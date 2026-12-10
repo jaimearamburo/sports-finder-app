@@ -2,6 +2,7 @@
   "name": "sports-finder-app",
   "version": "0.1.0",
   "private": true,
+  "license": "MIT",
   "scripts": {
     "dev": "next dev",
     "build": "node scripts/migrate-on-deploy.mjs && next build",
