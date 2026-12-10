@@ -107,3 +107,7 @@ pnpm test:e2e                     # end-to-end tests
 </table>
 
 </details>
+
+## License
+
+[MIT](LICENSE)
